@@ -1,0 +1,10 @@
+{
+  "_format": "hh-sol-artifact-1",
+  "contractName": "TFHE",
+  "sourceName": "fhevm/lib/TFHE.sol",
+  "abi": [],
+  "bytecode": "0x6080806040523460175760399081601c823930815050f35b5f80fdfe5f80fdfea2646970667358221220a05ca8e2c02a472203f4532be8a1640e0c6c6aee1afe10e559ea1e5fa471fb9664736f6c63430008180033",
+  "deployedBytecode": "0x5f80fdfea2646970667358221220a05ca8e2c02a472203f4532be8a1640e0c6c6aee1afe10e559ea1e5fa471fb9664736f6c63430008180033",
+  "linkReferences": {},
+  "deployedLinkReferences": {}
+}

@@ -1,0 +1,1161 @@
+{
+  "version": "3.4",
+  "log": [
+    {
+      "@openzeppelin/contracts/access/Ownable.sol:Ownable": {
+        "src": "@openzeppelin\\contracts\\access\\Ownable.sol:20",
+        "inherit": [
+          "@openzeppelin/contracts/utils/Context.sol:Context"
+        ],
+        "libraries": [],
+        "methods": [
+          "owner()",
+          "renounceOwnership()",
+          "transferOwnership(address)"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "Ownable",
+            "src": "@openzeppelin\\contracts\\access\\Ownable.sol:38"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "label": "_owner",
+              "offset": 0,
+              "slot": "0",
+              "type": "t_address",
+              "contract": "Ownable",
+              "src": "@openzeppelin\\contracts\\access\\Ownable.sol:21"
+            }
+          ],
+          "types": {
+            "t_address": {
+              "label": "address",
+              "numberOfBytes": "20"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": true,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "@openzeppelin/contracts/utils/Context.sol:Context": {
+        "src": "@openzeppelin\\contracts\\utils\\Context.sol:16",
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "@openzeppelin/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard": {
+        "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:32",
+        "inherit": [],
+        "libraries": [
+          "@openzeppelin/contracts/utils/StorageSlot.sol:StorageSlot"
+        ],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "ReentrancyGuard",
+            "src": "@openzeppelin\\contracts\\utils\\ReentrancyGuard.sol:58"
+          }
+        ],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "@openzeppelin/contracts/utils/StorageSlot.sol:StorageSlot": {
+        "src": "@openzeppelin\\contracts\\utils\\StorageSlot.sol:34",
+        "version": {
+          "withMetadata": "31f2c5354978c9a98741a7b4fdd4cada330459f624d960291cd84868a1c32551",
+          "withoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157",
+          "linkedWithoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/config/ZamaFHEVMConfig.sol:EthereumZamaFHEVMConfig": {
+        "src": "fhevm\\config\\ZamaFHEVMConfig.sol:50",
+        "version": {
+          "withMetadata": "7858d4048cf074402134fb776a9ddc14fac68619940e0db363a649ccefe483c2",
+          "withoutMetadata": "5c0b5480a114f7716c3da7026cc6311cdfe61806cb801638905f72fd9ced163b",
+          "linkedWithoutMetadata": "5c0b5480a114f7716c3da7026cc6311cdfe61806cb801638905f72fd9ced163b"
+        },
+        "inherit": [],
+        "libraries": [
+          "fhevm/lib/TFHE.sol:TFHE",
+          "fhevm/config/ZamaFHEVMConfig.sol:ZamaFHEVMConfig"
+        ],
+        "methods": [
+          "()"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "EthereumZamaFHEVMConfig",
+            "src": "fhevm\\config\\ZamaFHEVMConfig.sol:51"
+          }
+        ],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/config/ZamaFHEVMConfig.sol:SepoliaZamaFHEVMConfig": {
+        "src": "fhevm\\config\\ZamaFHEVMConfig.sol:37",
+        "version": {
+          "withMetadata": "4f7d53bff00457cb92e678ec21e049b0d4c5a13dcb479001cc9de608edc930e7",
+          "withoutMetadata": "bec51c7ab89f4869bfb41510ab00c1870cf7fbc05493a2470fb906092acefcdf",
+          "linkedWithoutMetadata": "bec51c7ab89f4869bfb41510ab00c1870cf7fbc05493a2470fb906092acefcdf"
+        },
+        "inherit": [],
+        "libraries": [
+          "fhevm/lib/TFHE.sol:TFHE",
+          "fhevm/config/ZamaFHEVMConfig.sol:ZamaFHEVMConfig"
+        ],
+        "methods": [
+          "()"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "SepoliaZamaFHEVMConfig",
+            "src": "fhevm\\config\\ZamaFHEVMConfig.sol:38"
+          }
+        ],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/config/ZamaFHEVMConfig.sol:ZamaFHEVMConfig": {
+        "src": "fhevm\\config\\ZamaFHEVMConfig.sol:14",
+        "version": {
+          "withMetadata": "c5b71be56059b86449ce1a43c6682a41f0afab7338c07b1e209c559b77716353",
+          "withoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157",
+          "linkedWithoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/gateway/GatewayCaller.sol:GatewayCaller": {
+        "src": "fhevm\\gateway\\GatewayCaller.sol:8",
+        "inherit": [],
+        "libraries": [
+          "fhevm/gateway/lib/Gateway.sol:Gateway"
+        ],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [
+            {
+              "label": "paramsEBool",
+              "offset": 0,
+              "slot": "0",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(ebool)3236)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:13"
+            },
+            {
+              "label": "paramsEUint4",
+              "offset": 0,
+              "slot": "1",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint4)3238)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:14"
+            },
+            {
+              "label": "paramsEUint8",
+              "offset": 0,
+              "slot": "2",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint8)3240)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:15"
+            },
+            {
+              "label": "paramsEUint16",
+              "offset": 0,
+              "slot": "3",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint16)3242)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:16"
+            },
+            {
+              "label": "paramsEUint32",
+              "offset": 0,
+              "slot": "4",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint32)3244)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:17"
+            },
+            {
+              "label": "paramsEUint64",
+              "offset": 0,
+              "slot": "5",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint64)3246)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:18"
+            },
+            {
+              "label": "paramsEAddress",
+              "offset": 0,
+              "slot": "6",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(eaddress)3252)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:19"
+            },
+            {
+              "label": "paramsAddress",
+              "offset": 0,
+              "slot": "7",
+              "type": "t_mapping(t_uint256,t_array(t_address)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:20"
+            },
+            {
+              "label": "paramsUint256",
+              "offset": 0,
+              "slot": "8",
+              "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:21"
+            },
+            {
+              "label": "requestedHandles",
+              "offset": 0,
+              "slot": "9",
+              "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:22"
+            }
+          ],
+          "types": {
+            "t_address": {
+              "label": "address",
+              "numberOfBytes": "20"
+            },
+            "t_array(t_address)dyn_storage": {
+              "label": "address[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_uint256)dyn_storage": {
+              "label": "uint256[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(eaddress)3252)dyn_storage": {
+              "label": "eaddress[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(ebool)3236)dyn_storage": {
+              "label": "ebool[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint16)3242)dyn_storage": {
+              "label": "euint16[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint32)3244)dyn_storage": {
+              "label": "euint32[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint4)3238)dyn_storage": {
+              "label": "euint4[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint64)3246)dyn_storage": {
+              "label": "euint64[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint8)3240)dyn_storage": {
+              "label": "euint8[]",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_address)dyn_storage)": {
+              "label": "mapping(uint256 => address[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)": {
+              "label": "mapping(uint256 => uint256[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(eaddress)3252)dyn_storage)": {
+              "label": "mapping(uint256 => eaddress[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(ebool)3236)dyn_storage)": {
+              "label": "mapping(uint256 => ebool[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint16)3242)dyn_storage)": {
+              "label": "mapping(uint256 => euint16[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint32)3244)dyn_storage)": {
+              "label": "mapping(uint256 => euint32[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint4)3238)dyn_storage)": {
+              "label": "mapping(uint256 => euint4[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint64)3246)dyn_storage)": {
+              "label": "mapping(uint256 => euint64[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint8)3240)dyn_storage)": {
+              "label": "mapping(uint256 => euint8[])",
+              "numberOfBytes": "32"
+            },
+            "t_uint256": {
+              "label": "uint256",
+              "numberOfBytes": "32"
+            },
+            "t_userDefinedValueType(eaddress)3252": {
+              "label": "eaddress",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(ebool)3236": {
+              "label": "ebool",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint16)3242": {
+              "label": "euint16",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint32)3244": {
+              "label": "euint32",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint4)3238": {
+              "label": "euint4",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint64)3246": {
+              "label": "euint64",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint8)3240": {
+              "label": "euint8",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": true,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/gateway/lib/Gateway.sol:Gateway": {
+        "src": "fhevm\\gateway\\lib\\Gateway.sol:30",
+        "version": {
+          "withMetadata": "d2387a54d402baff3b88988cc7b3334ba83e116d83caef651963c3cd3bf46547",
+          "withoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157",
+          "linkedWithoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157"
+        },
+        "inherit": [],
+        "libraries": [
+          "fhevm/lib/Impl.sol:Impl"
+        ],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/gateway/lib/Gateway.sol:IGatewayContract": {
+        "src": "fhevm\\gateway\\lib\\Gateway.sol:16",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "requestDecryption(uint256[],bytes4,uint256,uint256,bool)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/gateway/lib/Gateway.sol:IKMSVerifier": {
+        "src": "fhevm\\gateway\\lib\\Gateway.sol:7",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "verifyDecryptionEIP712KMSSignatures(address,uint256[],bytes,bytes[])"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/lib/Impl.sol:IACL": {
+        "src": "fhevm\\lib\\Impl.sol:65",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "allowTransient(uint256,address)",
+          "allow(uint256,address)",
+          "cleanTransientStorage()",
+          "isAllowed(uint256,address)",
+          "allowForDecryption(uint256[])"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/lib/Impl.sol:ITFHEExecutor": {
+        "src": "fhevm\\lib\\Impl.sol:21",
+        "inherit": [],
+        "libraries": [],
+        "methods": [
+          "fheAdd(uint256,uint256,bytes1)",
+          "fheSub(uint256,uint256,bytes1)",
+          "fheMul(uint256,uint256,bytes1)",
+          "fheDiv(uint256,uint256,bytes1)",
+          "fheRem(uint256,uint256,bytes1)",
+          "fheBitAnd(uint256,uint256,bytes1)",
+          "fheBitOr(uint256,uint256,bytes1)",
+          "fheBitXor(uint256,uint256,bytes1)",
+          "fheShl(uint256,uint256,bytes1)",
+          "fheShr(uint256,uint256,bytes1)",
+          "fheRotl(uint256,uint256,bytes1)",
+          "fheRotr(uint256,uint256,bytes1)",
+          "fheEq(uint256,uint256,bytes1)",
+          "fheNe(uint256,uint256,bytes1)",
+          "fheGe(uint256,uint256,bytes1)",
+          "fheGt(uint256,uint256,bytes1)",
+          "fheLe(uint256,uint256,bytes1)",
+          "fheLt(uint256,uint256,bytes1)",
+          "fheMin(uint256,uint256,bytes1)",
+          "fheMax(uint256,uint256,bytes1)",
+          "fheNeg(uint256)",
+          "fheNot(uint256)",
+          "verifyCiphertext(bytes32,address,bytes,bytes1)",
+          "cast(uint256,bytes1)",
+          "trivialEncrypt(uint256,bytes1)",
+          "trivialEncrypt(bytes,bytes1)",
+          "fheEq(uint256,bytes,bytes1)",
+          "fheNe(uint256,bytes,bytes1)",
+          "fheIfThenElse(uint256,uint256,uint256)",
+          "fheRand(bytes1)",
+          "fheRandBounded(uint256,bytes1)"
+        ],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/lib/Impl.sol:Impl": {
+        "src": "fhevm\\lib\\Impl.sol:77",
+        "version": {
+          "withMetadata": "0c32c0ad2bbbfc262afe2effc945dc538175fc9dfa49b6eb84b68de4909a4914",
+          "withoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157",
+          "linkedWithoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/lib/TFHE.sol:Common": {
+        "src": "fhevm\\lib\\TFHE.sol:24",
+        "version": {
+          "withMetadata": "ccf7b9b65a5ec7991c756f965e1c2d6cc1b4b7c37e7bc403858f13bd52e520df",
+          "withoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157",
+          "linkedWithoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157"
+        },
+        "inherit": [],
+        "libraries": [],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "fhevm/lib/TFHE.sol:TFHE": {
+        "src": "fhevm\\lib\\TFHE.sol:44",
+        "version": {
+          "withMetadata": "168cd6b634fd42f16c7fcd0e4cde87e06bb80af2a3e65e13043b8919a91bdab1",
+          "withoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157",
+          "linkedWithoutMetadata": "95d40a2c1c3f26a6a79fd4d364874e56c7fd721151816483687512865903c157"
+        },
+        "inherit": [],
+        "libraries": [
+          "fhevm/lib/Impl.sol:Impl",
+          "fhevm/lib/TFHE.sol:Common"
+        ],
+        "methods": [],
+        "linkReferences": [],
+        "errors": [],
+        "layout": {
+          "storage": [],
+          "types": {},
+          "layoutVersion": "1.2",
+          "flat": false,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      },
+      "src/MediVault.sol:MediVault": {
+        "src": "src\\MediVault.sol:23",
+        "version": {
+          "withMetadata": "286c992e57ced141d43e5074a40932ac359524c65bfffa2a55a7ca6fe2e0ae80",
+          "withoutMetadata": "316abc42bb0fba0db919221f4cc5108d4feaed5810b43d11e78e60d87daca5d7",
+          "linkedWithoutMetadata": "316abc42bb0fba0db919221f4cc5108d4feaed5810b43d11e78e60d87daca5d7"
+        },
+        "inherit": [
+          "@openzeppelin/contracts/utils/ReentrancyGuard.sol:ReentrancyGuard",
+          "@openzeppelin/contracts/access/Ownable.sol:Ownable",
+          "@openzeppelin/contracts/utils/Context.sol:Context",
+          "fhevm/gateway/GatewayCaller.sol:GatewayCaller",
+          "fhevm/config/ZamaFHEVMConfig.sol:SepoliaZamaFHEVMConfig"
+        ],
+        "libraries": [
+          "fhevm/lib/TFHE.sol:TFHE"
+        ],
+        "methods": [
+          "()",
+          "registerProfile(bytes32,bytes32,bytes32,bytes32,bytes,bytes,bytes,bytes)",
+          "updateProfile(bytes32,bytes32,bytes32,bytes32,bytes,bytes,bytes,bytes)",
+          "deleteProfile()",
+          "registerTrial(bytes32,bytes32,bytes32,bytes32,bytes32,bytes32,bytes32,bytes,bytes,bytes,bytes,bytes,bytes,bool,uint256,string)",
+          "deactivateTrial(bytes32)",
+          "requestEligibilityCheck(bytes32)",
+          "recordVerifiedMatch(bytes32,address)",
+          "getTrialPublicInfo(bytes32)",
+          "getActiveTrialIds()",
+          "hasProfile(address)",
+          "getPatientRequests(address)",
+          "hasRequestedMatch(address,bytes32)",
+          "getEncryptedEligibility(uint256)",
+          "getMatchRequest(uint256)"
+        ],
+        "linkReferences": [],
+        "errors": [
+          {
+            "kind": "constructor",
+            "contract": "MediVault",
+            "src": "src\\MediVault.sol:114"
+          }
+        ],
+        "layout": {
+          "storage": [
+            {
+              "label": "paramsEBool",
+              "offset": 0,
+              "slot": "0",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(ebool)3236)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:13"
+            },
+            {
+              "label": "paramsEUint4",
+              "offset": 0,
+              "slot": "1",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint4)3238)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:14"
+            },
+            {
+              "label": "paramsEUint8",
+              "offset": 0,
+              "slot": "2",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint8)3240)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:15"
+            },
+            {
+              "label": "paramsEUint16",
+              "offset": 0,
+              "slot": "3",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint16)3242)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:16"
+            },
+            {
+              "label": "paramsEUint32",
+              "offset": 0,
+              "slot": "4",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint32)3244)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:17"
+            },
+            {
+              "label": "paramsEUint64",
+              "offset": 0,
+              "slot": "5",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint64)3246)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:18"
+            },
+            {
+              "label": "paramsEAddress",
+              "offset": 0,
+              "slot": "6",
+              "type": "t_mapping(t_uint256,t_array(t_userDefinedValueType(eaddress)3252)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:19"
+            },
+            {
+              "label": "paramsAddress",
+              "offset": 0,
+              "slot": "7",
+              "type": "t_mapping(t_uint256,t_array(t_address)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:20"
+            },
+            {
+              "label": "paramsUint256",
+              "offset": 0,
+              "slot": "8",
+              "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:21"
+            },
+            {
+              "label": "requestedHandles",
+              "offset": 0,
+              "slot": "9",
+              "type": "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)",
+              "contract": "GatewayCaller",
+              "src": "fhevm\\gateway\\GatewayCaller.sol:22"
+            },
+            {
+              "label": "_owner",
+              "offset": 0,
+              "slot": "10",
+              "type": "t_address",
+              "contract": "Ownable",
+              "src": "@openzeppelin\\contracts\\access\\Ownable.sol:21"
+            },
+            {
+              "label": "_profiles",
+              "offset": 0,
+              "slot": "11",
+              "type": "t_mapping(t_address,t_struct(EncryptedProfile)57759_storage)",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:74"
+            },
+            {
+              "label": "_trials",
+              "offset": 0,
+              "slot": "12",
+              "type": "t_mapping(t_bytes32,t_struct(ClinicalTrial)57794_storage)",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:75"
+            },
+            {
+              "label": "_matchRequests",
+              "offset": 0,
+              "slot": "13",
+              "type": "t_mapping(t_uint256,t_struct(MatchRequest)57808_storage)",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:76"
+            },
+            {
+              "label": "_hasRequestedMatch",
+              "offset": 0,
+              "slot": "14",
+              "type": "t_mapping(t_address,t_mapping(t_bytes32,t_bool))",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:78"
+            },
+            {
+              "label": "_patientTrialRequests",
+              "offset": 0,
+              "slot": "15",
+              "type": "t_mapping(t_address,t_array(t_bytes32)dyn_storage)",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:79"
+            },
+            {
+              "label": "_trialMatchedPatients",
+              "offset": 0,
+              "slot": "16",
+              "type": "t_mapping(t_bytes32,t_array(t_address)dyn_storage)",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:79"
+            },
+            {
+              "label": "_activeTrialIds",
+              "offset": 0,
+              "slot": "17",
+              "type": "t_array(t_bytes32)dyn_storage",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:81"
+            },
+            {
+              "label": "_matchRequestNonce",
+              "offset": 0,
+              "slot": "18",
+              "type": "t_uint256",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:81"
+            },
+            {
+              "label": "_sponsorTrialCount",
+              "offset": 0,
+              "slot": "19",
+              "type": "t_mapping(t_address,t_uint256)",
+              "contract": "MediVault",
+              "src": "src\\MediVault.sol:83"
+            }
+          ],
+          "types": {
+            "t_address": {
+              "label": "address",
+              "numberOfBytes": "20"
+            },
+            "t_array(t_address)dyn_storage": {
+              "label": "address[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_bytes32)dyn_storage": {
+              "label": "bytes32[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_uint256)dyn_storage": {
+              "label": "uint256[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(eaddress)3252)dyn_storage": {
+              "label": "eaddress[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(ebool)3236)dyn_storage": {
+              "label": "ebool[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint16)3242)dyn_storage": {
+              "label": "euint16[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint32)3244)dyn_storage": {
+              "label": "euint32[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint4)3238)dyn_storage": {
+              "label": "euint4[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint64)3246)dyn_storage": {
+              "label": "euint64[]",
+              "numberOfBytes": "32"
+            },
+            "t_array(t_userDefinedValueType(euint8)3240)dyn_storage": {
+              "label": "euint8[]",
+              "numberOfBytes": "32"
+            },
+            "t_bool": {
+              "label": "bool",
+              "numberOfBytes": "1"
+            },
+            "t_bytes32": {
+              "label": "bytes32",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_address,t_array(t_bytes32)dyn_storage)": {
+              "label": "mapping(address => bytes32[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_address,t_mapping(t_bytes32,t_bool))": {
+              "label": "mapping(address => mapping(bytes32 => bool))",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_address,t_struct(EncryptedProfile)57759_storage)": {
+              "label": "mapping(address => struct MediVault.EncryptedProfile)",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_address,t_uint256)": {
+              "label": "mapping(address => uint256)",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_bytes32,t_array(t_address)dyn_storage)": {
+              "label": "mapping(bytes32 => address[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_bytes32,t_bool)": {
+              "label": "mapping(bytes32 => bool)",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_bytes32,t_struct(ClinicalTrial)57794_storage)": {
+              "label": "mapping(bytes32 => struct MediVault.ClinicalTrial)",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_address)dyn_storage)": {
+              "label": "mapping(uint256 => address[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_uint256)dyn_storage)": {
+              "label": "mapping(uint256 => uint256[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(eaddress)3252)dyn_storage)": {
+              "label": "mapping(uint256 => eaddress[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(ebool)3236)dyn_storage)": {
+              "label": "mapping(uint256 => ebool[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint16)3242)dyn_storage)": {
+              "label": "mapping(uint256 => euint16[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint32)3244)dyn_storage)": {
+              "label": "mapping(uint256 => euint32[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint4)3238)dyn_storage)": {
+              "label": "mapping(uint256 => euint4[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint64)3246)dyn_storage)": {
+              "label": "mapping(uint256 => euint64[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_array(t_userDefinedValueType(euint8)3240)dyn_storage)": {
+              "label": "mapping(uint256 => euint8[])",
+              "numberOfBytes": "32"
+            },
+            "t_mapping(t_uint256,t_struct(MatchRequest)57808_storage)": {
+              "label": "mapping(uint256 => struct MediVault.MatchRequest)",
+              "numberOfBytes": "32"
+            },
+            "t_string_storage": {
+              "label": "string",
+              "numberOfBytes": "32"
+            },
+            "t_struct(ClinicalTrial)57794_storage": {
+              "label": "struct MediVault.ClinicalTrial",
+              "members": [
+                {
+                  "label": "trialId",
+                  "type": "t_bytes32",
+                  "offset": 0,
+                  "slot": "0"
+                },
+                {
+                  "label": "sponsor",
+                  "type": "t_address",
+                  "offset": 0,
+                  "slot": "1"
+                },
+                {
+                  "label": "minAge",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "2"
+                },
+                {
+                  "label": "maxAge",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "3"
+                },
+                {
+                  "label": "requiredConditionCode",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "4"
+                },
+                {
+                  "label": "minBiomarkerScore",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "5"
+                },
+                {
+                  "label": "maxBiomarkerScore",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "6"
+                },
+                {
+                  "label": "requiredRegion",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "7"
+                },
+                {
+                  "label": "requiresRegionMatch",
+                  "type": "t_bool",
+                  "offset": 0,
+                  "slot": "8"
+                },
+                {
+                  "label": "maxParticipants",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "9"
+                },
+                {
+                  "label": "currentMatches",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "10"
+                },
+                {
+                  "label": "createdAt",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "11"
+                },
+                {
+                  "label": "active",
+                  "type": "t_bool",
+                  "offset": 0,
+                  "slot": "12"
+                },
+                {
+                  "label": "metadataURI",
+                  "type": "t_string_storage",
+                  "offset": 0,
+                  "slot": "13"
+                }
+              ],
+              "numberOfBytes": "448"
+            },
+            "t_struct(EncryptedProfile)57759_storage": {
+              "label": "struct MediVault.EncryptedProfile",
+              "members": [
+                {
+                  "label": "age",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "0"
+                },
+                {
+                  "label": "conditionCode",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "1"
+                },
+                {
+                  "label": "biomarkerScore",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "2"
+                },
+                {
+                  "label": "geographicRegion",
+                  "type": "t_userDefinedValueType(euint32)3244",
+                  "offset": 0,
+                  "slot": "3"
+                },
+                {
+                  "label": "registered",
+                  "type": "t_bool",
+                  "offset": 0,
+                  "slot": "4"
+                },
+                {
+                  "label": "registeredAt",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "5"
+                },
+                {
+                  "label": "consentVersion",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "6"
+                }
+              ],
+              "numberOfBytes": "224"
+            },
+            "t_struct(MatchRequest)57808_storage": {
+              "label": "struct MediVault.MatchRequest",
+              "members": [
+                {
+                  "label": "patient",
+                  "type": "t_address",
+                  "offset": 0,
+                  "slot": "0"
+                },
+                {
+                  "label": "trialId",
+                  "type": "t_bytes32",
+                  "offset": 0,
+                  "slot": "1"
+                },
+                {
+                  "label": "isEligible",
+                  "type": "t_userDefinedValueType(euint8)3240",
+                  "offset": 0,
+                  "slot": "2"
+                },
+                {
+                  "label": "requestedAt",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "3"
+                },
+                {
+                  "label": "resolved",
+                  "type": "t_bool",
+                  "offset": 0,
+                  "slot": "4"
+                },
+                {
+                  "label": "gatewayRequestId",
+                  "type": "t_uint256",
+                  "offset": 0,
+                  "slot": "5"
+                }
+              ],
+              "numberOfBytes": "192"
+            },
+            "t_uint256": {
+              "label": "uint256",
+              "numberOfBytes": "32"
+            },
+            "t_userDefinedValueType(eaddress)3252": {
+              "label": "eaddress",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(ebool)3236": {
+              "label": "ebool",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint16)3242": {
+              "label": "euint16",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint32)3244": {
+              "label": "euint32",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint4)3238": {
+              "label": "euint4",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint64)3246": {
+              "label": "euint64",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            },
+            "t_userDefinedValueType(euint8)3240": {
+              "label": "euint8",
+              "numberOfBytes": "32",
+              "underlying": "t_uint256"
+            }
+          },
+          "layoutVersion": "1.2",
+          "flat": true,
+          "namespaces": {}
+        },
+        "solcVersion": "0.8.24"
+      }
+    }
+  ]
+}
